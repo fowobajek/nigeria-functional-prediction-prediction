@@ -1,0 +1,14 @@
+/data/
+/shape files/
+/reports/
+/results/
+/SAP/
+*.sav
+*.SAV
+*.zip
+*.pdf
+*.rds
+*.RData
+.Rhistory
+.DS_Store
+__pycache__/
